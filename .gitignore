@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# JavaScript
+node_modules/
+frontend/node_modules/
+dist/
+build/
+.vite/
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.flutter-plugins
+mobile/build/
+mobile/.dart_tool/
+
+# Local data / credentials
+backend/data/students/
+backend/data/history/
+backend/uploads/
+backend/.env
+frontend/.env.local
+mobile/.env
+*.pem
+*.key
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

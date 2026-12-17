@@ -1,0 +1,1 @@
+import Dashboard from './Dashboard';import LecturerWorkspace from './LecturerWorkspace';export default function RoleHome(){let u={};try{u=JSON.parse(localStorage.getItem('user')||'{}')}catch{}return u.role==='lecturer'?<LecturerWorkspace/>:<Dashboard/>}

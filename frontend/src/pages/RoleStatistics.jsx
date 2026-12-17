@@ -1,0 +1,1 @@
+import Statistics from './Statistics';import LecturerStats from './LecturerStats';export default function RoleStatistics(){let u={};try{u=JSON.parse(localStorage.getItem('user')||'{}')}catch{}return u.role==='lecturer'?<LecturerStats/>:<Statistics/>}

@@ -1,0 +1,1 @@
+import History from './History';import LecturerHistory from './LecturerHistory';export default function RoleHistory(){let u={};try{u=JSON.parse(localStorage.getItem('user')||'{}')}catch{}return u.role==='lecturer'?<LecturerHistory/>:<History/>}
